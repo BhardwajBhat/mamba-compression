@@ -1,3 +1,4 @@
 1. abs_max, fischer, fisher_abs_mean for asvd, need to check it out
 2. DONE inproj and combined
 3. DONE svdllm fine tuning, but its not much better then whiteining
+4. Show results in a nice way
