@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local temp / scratch
+tmp/
+tmp_*/
+TODO/
+
+# Generated experiment outputs
+eval_cache/
+*_llm_eval_compare/
+*_llm_eval_compare.bak/
+*_compare/
+
+# Common run artifacts
+*.pt
+*.jsonl
+*.csv
+
+# Keep source-controlled docs and code
+!AGENTS.md
+!*.py
+
+# If result summaries or configs should be kept later, remove the broad
+# patterns above and whitelist specific files/directories instead.
